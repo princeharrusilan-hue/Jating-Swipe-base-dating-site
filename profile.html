@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile Page</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">Jating!</div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+          <div class="nav-links" id="navLinks">
+                <a href="homepage.html">Home</a>
+                <a href="matches.html">Matches</a>
+                <a href="discover.html">Discover</a>
+                <a href="#" id="openPremiumModal">Premium</a> 
+                <a href="profile.html">Profile</a>
+                <a href="start.html">Sign-up</a>
+                <a href="swipe.html">Start Jating!</a>
+            </div>
+           <div class="search-bar">
+              <input type="text" placeholder="Search matches...">
+            </div>
+      </div>
+    </header>
+      <div id="premiumModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <h2>Choose Your Premium Plan</h2>
+          <div class="plans">
+            <div class="plan silver">
+              <h3>Silver</h3>
+              <p>₱199/month</p>
+              <ul>
+                <li>Unlimited Swipes</li>
+                <li>See Who Liked You</li>
+              </ul>
+              <button>Select</button>
+            </div>
+            <div class="plan gold">
+              <h3>Gold</h3>
+              <p>₱299/month</p>
+              <ul>
+                <li>Unlimited Swipes</li>
+                <li>5 Free Boosts/month</li>
+                <li>Priority Matches</li>
+              </ul>
+              <button>Select</button>
+            </div>
+            <div class="plan platinum">
+              <h3>Platinum</h3>
+              <p>₱499/month</p>
+              <ul>
+                <li>All Gold Features</li>
+                <li>See Everyone's Likes</li>
+                <li>Unlimited Rewinds</li>
+              </ul>
+              <button>Select</button>
+            </div>
+          </div>
+        </div>
+      </div>
+  <div>
+    <img src="assets/assets-prof/cover.png" alt="cover-photo" class="cover">
+  </div>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="profile">
+        <img class="profile-pic" src="assets/assets-prof/jhoy.jpeg" alt="profile"/>
+        <h3>Randy Facalding</h3>
+      </div>
+      <div class="edit-wrapper">
+        <a href="#" class="edit-profile">
+          <img src="assets/assets-prof/edit.png" alt="icon">
+          <span>Edit Profile</span>
+        </a>
+      </div>
+      <p class="bio">Please period cramps, stay away from our queens!!(6'7 btw)</p>
+      <div class="features">
+        <div class="top"><p>📍 Trece Martirez City, Cavite</p>
+          <p>⭐ 4.5 of 321 ratings</p>
+        </div>
+        <hr>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>Age:</strong> 19</p>
+        <p><strong>Height:</strong> 169 cm</p>
+        <p><strong>Weight:</strong> 60 kg</p>  
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="status-card">
+        <div class="status">
+          <img class="prof1" src="assets/assets-prof/jhoy.jpeg" alt="prof">
+          <input type="text" placeholder="What's on your mind?">
+          <a href="#"><img class="add-photo" src="assets/assets-prof/photo.jpg" alt="Add Photo"></a> 
+        </div>
+        <div class="status-wrapper">
+          <button>Post</button>
+        </div>
+      </div>
+
+    <div class="card">
+      <p><strong>Arnold Schwarzeginger</strong> • Jan 16 at 9:21 PM</p>
+      <p>Gusto ko sana mag gym, kaso baka lalo akong sumarap</p>
+      <img src="assets/assets-prof/photo.jpeg" class="post-img" />
+      <p style="margin-top: 0.5rem;">💬 4 Comments • ❤️ 23 Likes</p>
+    </div>
+    <div id="editProfileModal" class="modal">
+  </div>
+  </main>
+</div>
+    <footer>
+        <div class="footer">
+            <div class="footer-logo">Jating!</div>
+            <div class="footer-contacts">
+                <a href="#">Contact Us</a>
+                <a href="#">Safety Tips</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-end">
+                <p>Find your perfect match &copy; 2025 Jating!</p>
+            </div>
+        </div>
+    </footer>
+
+   <script src="scripts/scripts.js"></script>            
+</body>
+</html>

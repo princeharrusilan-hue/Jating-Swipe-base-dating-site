@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jating App log in!</title>
+  <link rel="stylesheet" href="css/start.css" />
+</head>
+<body>
+  <div class="bg-image"></div>
+  <div class="landing-container">
+    <h1>Welcome to Jating!</h1>
+    <p>
+      Jating is a swipe-based dating site designed to help users connect with potential matches through a fun, interactive interface. With real-time chat features, it makes meeting new people easy and engaging. Whether you're looking for friendship, love, or casual connections, Jating brings exciting prospects right to your fingertips.
+    </p>
+    <h6 class="tag">"Your destiny might be one swipe ahead."</h6>
+
+    <a class="login-link" id="show-login">Click to Login</a>
+    <a href="homepage.html" class="login-link">Homepage</a>
+  </div>
+
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Login</h2>
+      <form>
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Your Name" required />
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Your Password" required />
+        <button type="button" class="start-link" id="signupbtn">Sign up</button>
+        <button type="button" class="signin" id="signInBtn">Sign in</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Find your perfect match &copy; 2025 Jating!</p>
+  </footer>
+
+  <script src="scripts/start.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jating site!</title>
+  <link rel="stylesheet" href="css/swipe.css" />
+</head>
+<body>
+  <div class="content_space">
+    <div class="app-wrapper">
+      <div class="prospects">
+        <div class="prospect prospect--prince">
+          <div class="prospect-info"><h2>Prins, 19</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+        <div class="prospect prospect--Maki">
+          <div class="prospect-info"><h2>Maki, 37</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+        <div class="prospect prospect--jogi">
+          <div class="prospect-info"><h2>Jogi, 26</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+        <div class="prospect prospect--kurt">
+          <div class="prospect-info"><h2>Kurt, 60</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+        <div class="prospect prospect--grijalde">
+          <div class="prospect-info"><h2>Grijalde, 39</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+        <div class="prospect prospect--andrei">
+          <div class="prospect-info"><h2>Andrei, 50</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+        <div class="prospect prospect--sir">
+          <div class="prospect-info"><h2>Jeromie, 1462</h2></div>
+          <h1 class="feedback feedback--passed">❌</h1>
+          <h1 class="feedback feedback--liked">❤️</h1>
+        </div>
+      </div>
+      <div class="buttons">
+        <button class="button button--pass">Pass</button>
+        <button class="button button--like">Like</button>
+        <button class="button button--chat" title="Chat">
+          <img src="assets/chatlogo.png" alt="Chat" />
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="chat-popup" id="chatPopup">
+    <h3>Interact with your match!</h3>
+    <div id="chatMessages" class="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Type a message..." />
+      <button id="chatSend">Send</button>
+    </div>
+  </div>
+  <div class="side-warning left-warning" id="leftWarning">
+    <button class="close-btn" onclick="closeWarning('leftWarning')">✖</button>
+    🚫 This app is intended for users aged 18 and older only. Please respect the age guidelines and use the app responsibly.
+  </div>
+  <div class="side-warning right-warning" id="rightWarning">
+    <button class="close-btn" onclick="closeWarning('rightWarning')">✖</button>
+    📛 Please use this app responsibly. Protect your privacy, avoid sharing sensitive information, and stay safe while connecting online!
+  </div>
+  <div id="noMoreModal" class="modal">
+    <div class="premium-modal">
+      <span id="closeNoMoreModal" class="close">&times;</span>
+      <h2>No More Profiles</h2>
+      <p>You've viewed all available profiles. Want more matches?</p>
+      <button id="openPremiumFromEmpty">View Premium Plans</button>
+    </div>
+  </div>
+  <div id="premiumModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closePremium">&times;</span>
+      <h2>Choose Your Premium Plan</h2>
+      <div class="plans">
+        <div class="plan silver">
+          <h3>Silver</h3>
+          <p>₱199/month</p>
+          <ul>
+            <li>Unlimited Swipes</li>
+            <li>See Who Liked You</li>
+          </ul>
+          <button>Select</button>
+        </div>
+        <div class="plan gold">
+          <h3>Gold</h3>
+          <p>₱299/month</p>
+          <ul>
+            <li>Unlimited Swipes</li>
+            <li>5 Free Boosts/month</li>
+            <li>Priority Matches</li>
+          </ul>
+          <button>Select</button>
+        </div>
+        <div class="plan platinum">
+          <h3>Platinum</h3>
+          <p>₱499/month</p>
+          <ul>
+            <li>All Gold Features</li>
+            <li>See Everyone's Likes</li>
+            <li>Unlimited Rewinds</li>
+          </ul>
+          <button>Select</button>
+        </div>
+      </div>
+    </div>
+</div>
+  <script src="scripts/swipe.js"></script>
+</body>
+</html>

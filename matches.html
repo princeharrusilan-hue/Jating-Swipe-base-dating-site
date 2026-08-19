@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Matches | Jating!</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">Jating!</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+               <div class="nav-links" id="navLinks">
+                <a href="homepage.html">Home</a>
+                <a href="matches.html">Matches</a>
+                <a href="discover.html">Discover</a>
+                <a href="#" id="openPremiumModal">Premium</a> 
+                <a href="profile.html">Profile</a>
+                <a href="start.html">Sign-up</a>
+                <a href="swipe.html">Start Jating!</a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search matches...">
+            </div>
+        </div>
+    </header>
+    <div id="premiumModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <h2>Choose Your Premium Plan</h2>
+          <div class="plans">
+            <div class="plan silver">
+              <h3>Silver</h3>
+              <p>₱199/month</p>
+              <ul>
+                <li>Unlimited Swipes</li>
+                <li>See Who Liked You</li>
+              </ul>
+              <button>Select</button>
+            </div>
+            <div class="plan gold">
+              <h3>Gold</h3>
+              <p>₱299/month</p>
+              <ul>
+                <li>Unlimited Swipes</li>
+                <li>5 Free Boosts/month</li>
+                <li>Priority Matches</li>
+              </ul>
+              <button>Select</button>
+            </div>
+            <div class="plan platinum">
+              <h3>Platinum</h3>
+              <p>₱499/month</p>
+              <ul>
+                <li>All Gold Features</li>
+                <li>See Everyone's Likes</li>
+                <li>Unlimited Rewinds</li>
+              </ul>
+              <button>Select</button>
+            </div>
+          </div>
+        </div>
+      </div>
+  <main>
+    <h1>Your Matches</h1>
+      <div class="message-tab">
+    <div class="matches">
+      <div class="match"><img src="assets/andrei.jpg" alt="Match"><span>Andrei</span></div>
+      <div class="match"><img src="assets/kurt.jpg" alt="Match"><span>Kurt</span></div>
+      <div class="match"><img src="assets/jeromie.jpg" alt="Match"><span>Jeromie</span></div>
+      <div class="match"><img src="assets/prins.jpg" alt="Match"><span>Prince</span></div>
+      <div class="match"><img src="assets/grijalde.jpg" alt="Match"><span>Grijalde</span></div>
+      <div class="match"><img src="assets/maki.jfif" alt="Match"><span>Makie</span></div>
+      <div class="match"><img src="assets/jogi.jpg" alt="Match"><span>Jogi</span></div>
+    </div>
+    </div>
+    <section class="match-section">
+      <h2>People You Liked</h2>
+      <ul class="match-list" id="likedMatchesList">
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+        <div class="footer">
+            <div class="footer-logo">Jating!</div>
+            <div class="footer-contacts">
+                <a href="#">Contact Us</a>
+                <a href="#">Safety Tips</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-end">
+                <p>Find your perfect match &copy; 2025 Jating!</p>
+            </div>
+        </div>
+  </footer>
+
+  <div id="chatModal" class="chat-modal">
+    <div class="chat-modal-content">
+      <span class="close-modal-btn" id="closeChatModal">&times;</span>
+      <h2 id="chatPartnerName">Chat with </h2>
+      <div id="chatMessagesModal" class="chat-messages-modal">
+      </div>
+      <div class="chat-input-modal">
+        <input type="text" id="chatInputModal" placeholder="Type your message..." />
+        <button id="sendChatMessageModal">Send</button>
+      </div>
+    </div>
+  </div>
+    <script src="scripts/scripts.js"></script>
+</body>
+</html>
