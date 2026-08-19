@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatchingImpact Dating</title>
+    <link rel="stylesheet" href="Hyun.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">MatchingImpact</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search matches...">
+            </div>
+            <button class="burger-menu" id="burgerMenu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="Hyun homepage.html" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="matches.php"><i class="fas fa-heart"></i> Matches</a>
+                <a href="messages.php"><i class="fas fa-comments"></i> Messages</a>
+                <a href="discover.php"><i class="fas fa-search"></i> Discover</a>
+                <a href="profile.php"><i class="fas fa-user"></i> Profile</a>
+                <a href="#" id="login-link"><i class="fas fa-sign-in-alt"></i> Login</a>
+            </div>
+        </div>
+    </header>
+    
+    <section class="banner">
+        <img src="assets/banner2.png" alt="Dating Banner">
+    </section>
+    
+    <section class="profiles scroll-container">
+        <h2 class="section-title">Featured Profiles</h2>
+        <div class="profiles-wrapper">
+            <div class="profile">
+                <img src="assets/Avatar_Arlecchino.png" alt="Profile 1">
+                <h3>Arle, 28</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Chasca.png" alt="Profile 2">
+                <h3>Chasca, 31</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Chiori.png" alt="Profile 3">
+                <h3>Chiori, 25</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Citlali.png" alt="Profile 4">
+                <h3>Citlali, 29</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Kinich.png" alt="Profile 5">
+                <h3>Kinich, 27</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Ororon.png" alt="Profile 6">
+                <h3>Ororon, 30</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Mualani.png" alt="Profile 7">
+                <h3>Mualani, 26</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="profile">
+                <img src="assets/Avatar_Xilonen.png" alt="Profile 8">
+                <h3>Xilo, 32</h3>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">HeartMatch</div>
+            <div class="footer-links">
+                <a href="#"><i class="fas fa-question-circle"></i> Contact Us</a>
+                <a href="#"><i class="fas fa-shield-alt"></i> Safety Tips</a>
+                <a href="#"><i class="fas fa-info-circle"></i> FAQ</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Find your perfect match &copy; 2024 MatchingImpact</p>
+        </div>
+    </footer>
+    
+    <div id="login-popup" class="modal">
+        <div class="login-content">
+            <span class="close">&times;</span>
+            <h2>Login or Create Account</h2>
+            <form id="loginForm" method="POST" action="api/login.php">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit">Login</button>
+                <button type="button" id="create-account">Create Account</button>
+            </form>
+        </div>
+    </div>
+<div id="register-popup" class="modal">
+    <div class="register-content">
+        <span class="close">&times;</span>
+        <div class="register-header">
+            <h2>Create Your Account</h2>
+            <p>Join MatchingImpact to find your perfect match</p>
+        </div>
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="reg-name">Full Name</label>
+                <input type="text" id="reg-name" required placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label for="reg-email">Email</label>
+                <input type="email" id="reg-email" required placeholder="your@email.com">
+                <small class="form-hint">We'll never share your email</small>
+            </div>
+            <div class="form-group">
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" required minlength="6" placeholder="Create a password">
+                <div class="password-strength">
+                    <div class="strength-meter"></div>
+                </div>
+                <small class="form-hint">Minimum 6 characters</small>
+            </div>
+            <div class="form-group">
+                <label for="reg-age">Age</label>
+                <input type="number" id="reg-age" min="18" max="100" required placeholder="Your age">
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <span class="btn-text">Create Account</span>
+                <span class="btn-loader" style="display: none;">
+                    <i class="fas fa-spinner fa-spin"></i>
+                </span>
+            </button>
+            <div class="auth-switch">
+                Already have an account? <a href="#" id="show-login">Sign in</a>
+            </div>
+        </form>
+    </div>
+</div>
+    
+    <script src="Hyun.js"></script>
+</body>
+</html>
