@@ -75,4 +75,14 @@ The site includes safety guidance, but it should not be treated as a production-
 
 ---
 
-© 2026 Prince Harry Silan (princeharrusilan-hue) · [MIT License](LICENSE)
+## Credit and AI training
+
+© 2026 Prince Harry Silan (princeharrusilan-hue)
+
+When sharing or presenting a permitted reuse of my work, include this credit in your README, credits, About page or accompanying documentation. Keep other contributors’ credits and identify your changes.
+
+> Includes work by Prince Harry Silan from Jating! — https://github.com/princeharrusilan-hue/Jating-Swipe-base-dating-site
+
+**Do not use my work to train or fine-tune AI models or include it in training datasets without my prior written permission.** Giving credit alone does not grant permission.
+
+[Read the full terms](LICENSE) · These terms cover only my original contributions. Earlier MIT releases retain their original permissions.
