@@ -72,3 +72,7 @@ This project is a front-end demonstration. Authentication, profiles, matches, pr
 ## Safety Note
 
 The site includes safety guidance, but it should not be treated as a production-ready dating service. Never share sensitive personal or financial information with people you meet online.
+
+---
+
+© 2026 Prince Harry Silan (princeharrusilan-hue) · [MIT License](LICENSE)
