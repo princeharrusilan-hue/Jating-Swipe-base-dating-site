@@ -1,5 +1,7 @@
 # Jating!
 
+[![Sponsor via GCash](https://raw.githubusercontent.com/princeharrusilan-hue/Chestpenser/main/docs/sponsor.svg)](https://github.com/princeharrusilan-hue/Chestpenser/blob/main/SPONSOR.md)
+
 Jating! is a swipe-based dating website prototype. It gives users a simple interface for discovering profiles, liking or passing on potential matches, viewing matches, and starting conversations.
 
 ## Features
